@@ -1,7 +1,6 @@
-import React, { useState,useEffect,useCallback } from "react";
+import { useState,useEffect,useCallback } from "react";
 import CommentItem from "./CommentItem";
-import mockComments from "../store/mockComments";
-import { useAuth } from "../context/AuthContext";
+import { useAuth } from "../context/useAuth";
 import { getComments, createComment, updateComment, deleteComment, likeComment, dislikeComment, } from "../api/commentApi";
 import { useNavigate } from "react-router-dom";
 import { toast } from "react-toastify";
@@ -49,9 +48,35 @@ const PostComments = ({ postId }) => {
     }
   }, [postId]);
 
-  useEffect(() => {
-    fetchComments();
-  }, [fetchComments]);
+ useEffect(() => {
+  let isActive = true;
+
+  const loadInitialComments = async () => {
+    try {
+      const res = await getComments(postId);
+
+      if (isActive) {
+        setAllComments(res.data.comments || []);
+      }
+    } catch (err) {
+      console.error("Failed to load comments:", err);
+
+      if (isActive) {
+        setAllComments([]);
+      }
+    } finally {
+      if (isActive) {
+        setLoading(false);
+      }
+    }
+  };
+
+  loadInitialComments();
+
+  return () => {
+    isActive = false;
+  };
+}, [postId]);
 
 
   const rootComments = allComments.filter((c) => !c.parentComment);

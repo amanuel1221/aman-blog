@@ -1,4 +1,4 @@
-import React, { useMemo, lazy, Suspense, useState, useEffect } from "react";
+import { useMemo, lazy, Suspense, useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import SEO from "../components/SEO";
 import HomeHero from "../components/HomeHero";

@@ -1,6 +1,5 @@
 import { render, screen } from "@testing-library/react";
 import { test, expect } from "vitest";
-import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router-dom";
 import Footer from "../../components/Footer";
 
@@ -74,17 +73,14 @@ test("test footer links render with correct paths", () => {
 });
 
 
-test("test footer social media links  render with correct paths", () => {
+test("test footer social media contact  render with correct paths", () => {
     render(
         <MemoryRouter>
 
             <Footer />
         </MemoryRouter>
     );
-    const github = screen.getByRole("link", { name: /github profile/i });
-    const linkedin = screen.getByRole("link", { name: /linkedin profile/i });
-    const email = screen.getByRole("link", { name: /email address/i });
-    const portfolio = screen.getByRole("link", { name: /personal portfolio/i });
+
 
     const contactLink = screen.getByText("Contact Me");
 

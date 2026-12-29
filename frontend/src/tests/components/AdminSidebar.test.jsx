@@ -6,7 +6,7 @@ import Sidebar from "../../admin/components/Sidebar";
 
 const mockLogoutAdmin = vi.fn();
 
-vi.mock("../../context/AuthContext", () => ({
+vi.mock("../../context/useAuth", () => ({
   useAuth: () => ({
     admin: {
       name: "Jane Admin",

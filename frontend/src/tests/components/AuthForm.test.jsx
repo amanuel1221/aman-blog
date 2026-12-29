@@ -1,4 +1,3 @@
-import React from "react";
 import { render, screen, fireEvent, waitFor } from "@testing-library/react";
 import { describe, it, expect, vi, beforeEach } from "vitest";
 import { MemoryRouter } from "react-router-dom";
@@ -7,7 +6,7 @@ import AuthForm from "../../components/AuthForm";
 const mockLogin = vi.fn();
 const mockSignup = vi.fn();
 
-vi.mock("../../context/AuthContext", () => ({
+vi.mock("../../context/useAuth", () => ({
   useAuth: () => ({
     login: mockLogin,
     signup: mockSignup,

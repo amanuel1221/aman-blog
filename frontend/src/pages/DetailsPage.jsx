@@ -3,10 +3,8 @@ import { useParams, NavLink } from "react-router-dom";
 
 import SEO from "../components/SEO";
 import { FaUserCircle } from "react-icons/fa";
+import { getPostBySlug, getPosts } from "../api/postApi";
 
-import { getPostBySlug, getPosts, viewPost } from "../api/postApi";
-
-import { useAuth } from "../context/AuthContext";
 
 import ReadingProgressBar from "../components/ReadingProgressBar";
 import ScrollToTopButton from "../components/ScrollToTopButton";
@@ -115,21 +113,32 @@ const MarkdownRenderer = lazy(() => {
               <td className="border border-gray-200 px-4 py-3 text-gray-700" {...props} />
             ),
 
-            code({ inline, children, ...props }) {
-              if (inline) {
-                return (
-                  <code className="rounded bg-gray-100 px-2 py-1 font-mono text-sm text-pink-600" {...props}>
-                    {children}
-                  </code>
-                );
-              }
+        pre({ children }) {
+  const codeElement = React.Children.toArray(children).find(
+    (child) => React.isValidElement(child)
+  );
 
-              return (
-                <CodeBlock {...props}>
-                  {children}
-                </CodeBlock>
-              );
-            },
+  const className = codeElement?.props?.className || "";
+  const language =
+    /language-(\w+)/.exec(className)?.[1] || "code";
+
+  return (
+    <CodeBlock language={language}>
+      {codeElement?.props?.children}
+    </CodeBlock>
+  );
+},
+
+code({ children, ...props }) {
+  return (
+    <code
+      className="rounded bg-gray-100 px-2 py-1 font-mono text-sm text-pink-600"
+      {...props}
+    >
+      {children}
+    </code>
+  );
+},
           }}
         >
           {content}
@@ -148,7 +157,6 @@ const ComponentLoader = () => (
 const DetailsPage = () => {
   const { id: slug } = useParams();
 
-  const { user } = useAuth();
 
   const [post, setPost] = useState(null);
   const [related, setRelated] = useState([]);

@@ -1,4 +1,3 @@
-import React from 'react';
 import { NavLink } from 'react-router-dom';
 import NotesGrid from '../components/NotesGrid';
 import SEO from '../components/SEO';

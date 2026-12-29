@@ -1,17 +1,16 @@
-import React from "react";
-import { render, screen, waitFor } from "@testing-library/react";
+import { render, screen } from "@testing-library/react";
 import { describe, it, expect, vi, beforeEach } from "vitest";
 import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router-dom";
 import PostReactions from "../../components/PostReactions";
-import { useAuth } from "../../context/AuthContext";
+import { useAuth } from "../../context/useAuth";
 import * as postApi from "../../api/postApi";
 
 // Corrected mock fields using _id to match the component's tracking logic
 const mockUser = { _id: "user-1" };
 const mockNavigate = vi.fn();
 
-vi.mock("../../context/AuthContext", () => ({
+vi.mock("../../context/useAuth", () => ({
   useAuth: vi.fn(),
 }));
 

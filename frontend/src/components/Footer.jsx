@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { NavLink } from 'react-router-dom';
 import { FaGithub, FaLinkedin, FaBriefcase } from "react-icons/fa";
 import { HiMail } from "react-icons/hi";

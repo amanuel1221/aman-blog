@@ -1,6 +1,5 @@
 import { useState } from "react";
-import { useAdminAuth } from "../../context/AdminAuthContext";
-
+import { useAdminAuth } from "../../context/useAdminAuth";
 const AdminSettings = () => {
   const { admin } = useAdminAuth();
   const [notificationsEnabled, setNotificationsEnabled] = useState(true);

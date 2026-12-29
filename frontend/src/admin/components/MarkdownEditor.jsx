@@ -1188,6 +1188,8 @@ const EditorToolbar = ({
 const EditorContent = ({
   value,
   onChange,
+  testId,
+  ariaLabel,
 }) => {
 
   const onChangeRef =
@@ -1198,6 +1200,22 @@ const EditorContent = ({
     onChangeRef.current =
       onChange;
   }, [onChange]);
+
+  const [isLoading, getInstance] = useInstance();
+
+  useEffect(() => {
+    if (isLoading) return;
+
+    const editor = getInstance();
+    if (!editor) return;
+
+    editor.action((ctx) => {
+      const view = ctx.get(editorViewCtx);
+
+      view.dom.setAttribute("data-testid", testId);
+      view.dom.setAttribute("aria-label", ariaLabel);
+    });
+  }, [isLoading, getInstance, testId, ariaLabel]);
 
 
   useEditor((root) => {
@@ -1469,10 +1487,12 @@ const MarkdownEditor = ({
         />
 
 
-        <EditorContent
-          value={value}
-          onChange={onChange}
-        />
+       <EditorContent
+  value={value}
+  onChange={onChange}
+  testId="markdown-editor-input"
+  ariaLabel="Post content"
+/>
 
       </div>
 

@@ -4,7 +4,7 @@ import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router-dom";
 import NavBar from "../../components/NavBar";
 import SearchModal from "../../components/SearchModal";
-vi.mock("../../context/AuthContext", () => ({
+vi.mock("../../context/useAuth", () => ({
   useAuth: () => ({ user: null, logout: vi.fn() }),
 }));
 vi.mock("../../api/postApi", () => ({

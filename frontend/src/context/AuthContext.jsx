@@ -1,9 +1,9 @@
-import React, {
-  createContext,
-  useContext,
+import {
   useEffect,
   useState,
 } from "react";
+
+import { AuthContext } from "./AuthContextValue";
 
 import {
   loginUser,
@@ -12,47 +12,53 @@ import {
   getCurrentUser,
 } from "../api/authApi";
 
-const AuthContext = createContext();
-
 export const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(true);
-  const [error, setError] = useState("");
 
+  // Check authentication on mount.
   useEffect(() => {
-    checkAuth();
-  }, []);
+    let isActive = true;
 
-  const checkAuth = async () => {
-    try {
-      const { data } = await getCurrentUser();
+    const checkAuth = async () => {
+      try {
+        const { data } = await getCurrentUser();
 
-      if (data.success) {
-        setUser(data.user);
+        if (!isActive) return;
 
-        // Keep localStorage only as a UI convenience
-        localStorage.setItem(
-          "auth_user",
-          JSON.stringify(data.user)
-        );
-      } else {
+        if (data.success) {
+          setUser(data.user);
+          localStorage.setItem(
+            "auth_user",
+            JSON.stringify(data.user)
+          );
+        } else {
+          setUser(null);
+          localStorage.removeItem("auth_user");
+        }
+      } catch {
+        if (!isActive) return;
+
         setUser(null);
         localStorage.removeItem("auth_user");
+      } finally {
+        if (isActive) {
+          setLoading(false);
+        }
       }
-    } catch (err) {
-      setUser(null);
-      localStorage.removeItem("auth_user");
-    } finally {
-      setLoading(false);
-    }
-  };
+    };
 
+    checkAuth();
+
+    return () => {
+      isActive = false;
+    };
+  }, []);
+
+  // Login
   const login = async (email, password) => {
     try {
-      const res = await loginUser({
-        email,
-        password,
-      });
+      const res = await loginUser({ email, password });
 
       setUser(res.data.user);
 
@@ -75,6 +81,7 @@ export const AuthProvider = ({ children }) => {
     }
   };
 
+  // Signup
   const signup = async (name, email, password) => {
     try {
       const res = await registerUser({
@@ -104,6 +111,7 @@ export const AuthProvider = ({ children }) => {
     }
   };
 
+  // Logout
   const logout = async () => {
     try {
       await logoutUser();
@@ -120,7 +128,6 @@ export const AuthProvider = ({ children }) => {
       value={{
         user,
         loading,
-        error,
         login,
         signup,
         logout,
@@ -131,5 +138,3 @@ export const AuthProvider = ({ children }) => {
     </AuthContext.Provider>
   );
 };
-
-export const useAuth = () => useContext(AuthContext);

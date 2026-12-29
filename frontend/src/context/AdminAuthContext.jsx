@@ -1,6 +1,5 @@
-import React, { createContext, useContext, useEffect, useState } from "react";
-
-const AdminAuthContext = createContext();
+import { useState } from "react";
+import { AdminAuthContext } from "./AdminAuthContextValue";
 
 // Mock admin (later replaced by backend JWT)
 const mockAdmin = {
@@ -11,22 +10,15 @@ const mockAdmin = {
 };
 
 export const AdminAuthProvider = ({ children }) => {
-  const [admin, setAdmin] = useState(null);
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
+  const [admin, setAdmin] = useState(() => {
     const saved = localStorage.getItem("admin_user");
+    return saved ? JSON.parse(saved) : null;
+  });
 
-    if (saved) {
-      setAdmin(JSON.parse(saved));
-    }
-
-    setLoading(false);
-  }, []);
+  const [loading] = useState(false);
 
   // LOGIN
-  const loginAdmin = (email, password) => {
-    // Later: replace with backend API
+  const loginAdmin = () => {
     const loggedAdmin = mockAdmin;
 
     setAdmin(loggedAdmin);
@@ -56,6 +48,3 @@ export const AdminAuthProvider = ({ children }) => {
     </AdminAuthContext.Provider>
   );
 };
-
-// Hook
-export const useAdminAuth = () => useContext(AdminAuthContext);

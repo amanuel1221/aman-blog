@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { FaCheckCircle, FaMapMarkerAlt, FaGithub, FaLinkedin, FaTwitter, FaEnvelope } from "react-icons/fa";
 import { SiHackerrank } from "react-icons/si";
 import { submitContactMessage } from "../api/contactApi";
