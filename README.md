@@ -1,115 +1,180 @@
 # 👋 Hi, I'm Amanuel Amare
 
-### Full Stack Developer · Performance Specialist · Software Engineering Student
+### Full-Stack Developer · Frontend Performance & Testing · Software Engineering Student
 
-I build **fast, maintainable, and production-ready web applications** with a strong focus on **React performance, testing, frontend architecture, and full-stack development**.
+I build **fast, maintainable, and production-ready web applications**, with a strong focus on **React development, frontend performance, software testing, and full-stack engineering**.
 
-My work spans from building responsive React interfaces and optimizing real-world applications to designing REST APIs, authentication systems, database architecture, automated tests, PWAs, and AI-powered features.
+My experience includes developing responsive user interfaces, optimizing web applications, building REST APIs and authentication systems, designing database-driven applications, writing automated tests, developing Progressive Web Apps (PWAs), and integrating AI-powered features.
 
 ```text
 Frontend        → React · JavaScript · Vite · Tailwind CSS
 Backend         → Node.js · Express · MongoDB · REST APIs
 Testing         → Vitest · React Testing Library · Supertest
-Engineering     → Performance · Architecture · Accessibility · SEO
-Production      → Vercel · Render · MongoDB Atlas · Cloudinary
-Exploring       → TypeScript · Next.js · AI Engineering
+Engineering     → Performance Optimization · Architecture · Accessibility · SEO
+CI/CD           → GitHub Actions · Automated Testing · Parallel Workflows · Node.js Matrix
+Deployment      → Vercel · Render · MongoDB Atlas · Cloudinary
+Additional      → Progressive Web Apps · Telegram Mini Apps · AI Integrations
+Learning        → TypeScript · Next.js · AI Engineering
 ```
 
 ### What I Care About
 
-*  **Performance** — building fast interfaces and optimizing real-world bottlenecks
-*  **Testing** — treating automated testing as part of development, not an afterthought
-*  **Architecture** — writing code that is reusable, maintainable, and easy to extend
-*  **Reliability** — building authentication, validation, error handling, and secure APIs
-*  **Accessibility & UX** — creating interfaces that are usable across devices and users
-*  **Continuous improvement** — measuring, debugging, refactoring, and learning from each project
+* **Performance** — building fast interfaces and identifying real-world performance bottlenecks
+* **Testing** — making automated testing an integral part of the development process
+* **Architecture** — designing reusable, maintainable, and extensible software
+* **Reliability** — implementing robust authentication, input validation, error handling, and secure APIs
+* **Accessibility & UX** — creating accessible, responsive, and intuitive user experiences
+* **Continuous Improvement** — measuring, debugging, refactoring, and learning from every project
 
 > **I prefer evidence over hype: build it, test it, measure it, improve it.**
 
 ---
 
-###  Currently
+### Currently
 
-* Building full-stack applications with **React, Node.js, Express, and MongoDB**
-* Specializing in **React performance and frontend engineering**
-* Writing production tests with **Vitest, React Testing Library, and Supertest**
-* Exploring **AI-powered applications and AI engineering**
-* Strengthening my knowledge of **TypeScript, Next.js, backend architecture, and system design**
+* Developing full-stack applications using **React, Node.js, Express, and MongoDB**
+* Improving **React performance, frontend architecture, and application quality**
+* Writing automated tests with **Vitest, React Testing Library, and Supertest**
+* Building and exploring **AI-powered applications and integrations**
+* Deepening my knowledge of **TypeScript, Next.js, backend architecture, and system design**
 
 ---
-
 ### 🔗 Find Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-amanuel1221-181717?style=for-the-badge\&logo=github)](https://github.com/amanuel1221)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge\&logo=vercel)](https://amanuel-portfolio-flame.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-amanuel1221-181717?style=for-the-badge&logo=github)](https://github.com/amanuel1221)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel)](https://amanuel-portfolio-flame.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/amanuel-amare-684234372)
 
-**Bahir Dar, Ethiopia · Software Engineering @ Bahir Dar University**
+**Bahir Dar, Ethiopia · BSc Software Engineering Student · Bahir Dar University**
 
 ---
 
-## 🌐 Live Demo & Source Code
+## 🌐 Featured Project
 
-###  Aman Blog
+### Aman Blog
 
-A full-stack blogging platform combining content management, authentication, community features, automated testing, SEO, media management, and production deployment.
+A full-stack blogging platform built with the MERN stack, featuring authentication, content management, community interactions, admin analytics, automated testing, SEO, and media management.
 
-| Resource                | Link                                                                         |
-| ----------------------- | ---------------------------------------------------------------------------- |
-| 🌐 **Live Application** | [aman-blog-seven.vercel.app](https://aman-blog-seven.vercel.app)             |
-| 💻 **Source Code**      | [github.com/amanuel1221/aman-blog](https://github.com/amanuel1221/aman-blog) |
-| ⚙️ **Backend API**      | [aman-blog-8jg2.onrender.com](https://aman-blog-8jg2.onrender.com)           |
+| Resource | Link |
+|---|---|
+| 🌐 **Live Application** | [aman-blog-seven.vercel.app](https://aman-blog-seven.vercel.app) |
+| 💻 **Source Code** | [github.com/amanuel1221/aman-blog](https://github.com/amanuel1221/aman-blog) |
+| ⚙️ **Backend API** | [aman-blog-8jg2.onrender.com](https://aman-blog-8jg2.onrender.com) |
 
-> **Frontend:** React + Vite + Tailwind CSS
-> **Backend:** Node.js + Express + MongoDB
-> **Testing:** Vitest + React Testing Library + Supertest
-> **Infrastructure:** Vercel + Render + MongoDB Atlas + Cloudinary
+**Technology Stack**
+
+- **Frontend:** React, Vite, Tailwind CSS
+- **Backend:** Node.js, Express, MongoDB
+- **Testing:** Vitest, React Testing Library, Supertest
+- **Infrastructure:** Vercel, Render, MongoDB Atlas, Cloudinary
+
+## ⚙️ CI/CD & Automation
+
+[![GitHub Actions CI Status](https://github.com/amanuel1221/aman-blog/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/amanuel1221/aman-blog/actions/workflows/ci.yml)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-Continuous_Integration-2088FF?logo=githubactions&logoColor=white)
+![Node.js Compatibility](https://img.shields.io/badge/Node.js-22%20%7C%2024%20%7C%2026-339933?logo=nodedotjs&logoColor=white)
+
+**CI Platform:** GitHub Actions  
+**Workflow Configuration:** `.github/workflows/ci.yml`
+
+I implemented an automated **Continuous Integration (CI) pipeline** for Aman Blog to enforce code quality, validate application behavior, and verify production builds across multiple Node.js versions.
+
+### Automated CI Checks
+
+- **Frontend Linting:** Runs ESLint checks across Node.js 22, 24, and 26.
+- **Frontend Testing:** Executes Vitest and React Testing Library tests across the same Node.js versions.
+- **Backend Testing:** Runs automated backend tests using Vitest and Supertest across Node.js 22, 24, and 26.
+- **Production Build:** Builds the frontend after the linting and testing jobs complete successfully.
+- **Reproducible Installation:** Uses `npm ci` for consistent dependency installation.
+
+### Test Results
+
+**51 test files · 398 passing tests**
+
+| Test Suite | Test Files | Passing Tests |
+|---|---:|---:|
+| Frontend | 37 | 255 |
+| Backend | 14 | 143 |
+| **Total** | **51** | **398** |
+
+### Workflow Triggers
+
+- Pushes to `main`
+- Pushes to `feature/**` branches
+- Pull requests targeting `main`
+- Manual execution through `workflow_dispatch`
+
+## 🚀 Production Deployment & Hosting Experience
+
+Aman Blog uses a distributed deployment architecture, with its frontend, backend API, database, and media storage hosted through separate services.
+
+### Production Infrastructure
+
+![Vercel Frontend Hosting](https://img.shields.io/badge/Frontend-Vercel-000000?logo=vercel&logoColor=white)
+![Render Backend Hosting](https://img.shields.io/badge/Backend-Render-46E3B7?logo=render&logoColor=black)
+![MongoDB Atlas Database](https://img.shields.io/badge/Database-MongoDB_Atlas-47A248?logo=mongodb&logoColor=white)
+![Cloudinary Media Storage](https://img.shields.io/badge/Media-Cloudinary-3448C5?logo=cloudinary&logoColor=white)
+
+- **Frontend Deployment:** Vercel — hosting the React application.
+- **Backend Deployment:** Render — hosting the Node.js and Express API.
+- **Database Hosting:** MongoDB Atlas — managed MongoDB database.
+- **Media Management:** Cloudinary — image and media storage.
+
+### Additional Hosting Experience
+
+I have also gained practical experience working with **Yegara Hosting**, including:
+
+- **cPanel:** Hosting control panel and application management.
+- **VPS Hosting:** Working with virtual private server environments.
+- **Deployment Workflows:** Understanding application deployment and hosting configurations.
+
+This experience has given me exposure to different hosting environments, from managed cloud platforms to traditional hosting control panels and VPS infrastructure.
 
 ### ⭐ Explore the Project
 
 **[🌐 Open Live Application](https://aman-blog-seven.vercel.app)** · **[💻 View Source Code](https://github.com/amanuel1221/aman-blog)**
 
-
 ---
 
 ## 🧠 Engineering Highlights
 
-Aman Blog is more than a CRUD blogging application. It was built as a practical exercise in **full-stack engineering, software architecture, testing, performance, and production deployment**.
+Aman Blog is more than a CRUD blogging application. It is a practical demonstration of **full-stack engineering, software architecture, automated testing, performance optimization, and production deployment**.
 
 ### 🏗️ Full-Stack Architecture
 
-* Built the application from frontend to backend using **React, Node.js, Express, and MongoDB**
-* Structured the backend around **routes, controllers, services, models, validators, middleware, and utilities**
-* Designed reusable React components, hooks, layouts, API modules, and application state
-* Implemented RESTful APIs for authentication, posts, comments, reactions, contacts, and administration
+* Developed the application end to end using **React, Node.js, Express, and MongoDB**
+* Organized the backend into modular layers: **routes, controllers, services, models, validators, middleware, and utilities**
+* Built reusable React components, custom hooks, layouts, API modules, and application state management
+* Designed RESTful APIs for authentication, posts, comments, reactions, contact management, and administration
 
 ### 🧪 Testing as Part of Development
 
-* Built a dedicated automated testing system using **Vitest, React Testing Library, User Event, and Supertest**
-* **51 test files and 398 assertions** across the application
-* Tested both frontend behavior and backend API logic
-* Covered authentication, forms, navigation, posts, comments, validation, error states, services, controllers, and middleware
-* Focused on testing **real user behavior and application behavior**, rather than implementation details
+* Built an automated testing suite using **Vitest, React Testing Library, User Event, and Supertest**
+* **51 test files and 398 passing tests** across the frontend and backend
+* Tested frontend interactions, component behavior, and backend API logic
+* Covered authentication, forms, navigation, posts, comments, validation, error handling, services, controllers, and middleware
+* Focused on testing **real user interactions and observable application behavior**, rather than relying only on implementation details
 
 > **Testing philosophy:** If it isn't tested with Vitest, it isn't finished.
 
 ### ⚡ Performance Engineering
 
-* Applied **lazy loading and code splitting** to reduce unnecessary JavaScript
-* Optimized image loading and media delivery
-* Reduced unnecessary API requests and frontend work
-* Improved React rendering efficiency
-* Optimized database queries and pagination
-* Used performance measurements to identify and address bottlenecks
+* Applied **lazy loading and code splitting** to manage frontend loading and reduce unnecessary JavaScript
+* Improved image loading and media delivery
+* Reduced unnecessary API requests and avoidable frontend operations
+* Worked on React rendering efficiency and component performance
+* Applied database query optimization and pagination
+* Used performance measurements and debugging to identify potential bottlenecks
 
 ### 🔐 Authentication & Security
 
-* Implemented JWT-based authentication
-* Stored authentication tokens using **HTTP-only cookies**
+* Implemented **JWT-based authentication**
+* Used **HTTP-only cookies** for authentication token storage
 * Added protected routes and authorization middleware
-* Implemented password hashing with bcrypt
-* Added request validation and error handling
+* Implemented password hashing with **bcrypt**
+* Added request validation and centralized error handling
 * Configured CORS and environment-based secrets
-* Added file upload validation and controlled media handling
+* Implemented file upload validation and controlled media handling
 
 ### 🖼️ Media & Content Management
 
@@ -244,27 +309,25 @@ This forced me to think beyond individual components and consider **architecture
 
 ### 📚 What This Project Taught Me
 
-Building Aman Blog helped me move from simply writing frontend code toward thinking more like a **full-stack software engineer**.
+Building Aman Blog helped me grow from focusing primarily on frontend implementation to understanding how a **full-stack application is designed, tested, deployed, and maintained**.
 
-I gained practical experience with:
+Through this project, I gained practical experience in:
 
-* Designing and consuming REST APIs
-* Structuring backend applications using layered architecture
-* Managing authentication and authorization
-* Modeling application data with MongoDB and Mongoose
-* Writing frontend and backend tests
-* Debugging production issues
-* Working with external services and APIs
-* Optimizing application performance
-* Deploying and maintaining a full-stack application
-* Refactoring code as requirements changed
+- Designing and integrating REST APIs across frontend and backend.
+- Structuring backend applications with modular, layered architecture.
+- Implementing authentication, authorization, and request validation.
+- Modeling application data using MongoDB and Mongoose.
+- Writing automated tests for frontend interactions and backend behavior.
+- Debugging issues across development and production environments.
+- Integrating third-party services for authentication, email, and media management.
+- Improving application performance and user experience.
+- Deploying and maintaining a full-stack application.
+- Refactoring code as requirements and application complexity evolved.
 
-Most importantly, the project taught me that **shipping software is only one part of engineering**.
+**My biggest takeaway:** Building software is not just about making features work. It's also about making the application reliable, testable, secure, maintainable, and understandable to other developers.
 
-A maintainable application also needs to be testable, observable, secure, performant, and understandable to the next developer who works on it.
+Aman Blog taught me to think beyond individual features and consider the application as a complete system.
 
----
----
 
 ## ✨ Core Features
 
@@ -487,23 +550,27 @@ The interface is designed to work across:
 Responsive layouts, loading states, error states, and interaction feedback are considered throughout the application.
 
 ---
+### 🧪 Reliability Through Testing
 
-### Reliability Through Testing
+Automated testing is part of the development workflow for Aman Blog, helping validate frontend behavior, backend functionality, and important application flows.
 
-Important application flows are backed by automated tests using:
+**Testing tools:**
 
-* **Vitest**
-* **React Testing Library**
-* **User Event**
-* **Supertest**
+- **Vitest** — test runner and assertions.
+- **React Testing Library** — component and user-behavior testing.
+- **@testing-library/user-event** — realistic user interaction simulation.
+- **Supertest** — HTTP endpoint and API integration testing.
 
-Testing covers frontend behavior, backend APIs, authentication, validation, forms, navigation, content interactions, and error handling.
+**Test suite results:**
 
-The current project contains **51 test files and 398 assertions**.
+| Test Suite | Test Files | Passing Tests |
+|---|---:|---:|
+| Frontend | 37 | 255 |
+| Backend | 14 | 143 |
+| **Total** | **51** | **398** |
 
----
+Tests cover authentication, forms, navigation, components, API endpoints, validation, services, middleware, posts, comments, and error handling.
 
----
 
 ## 🛠️ Technical Stack
 
@@ -587,16 +654,22 @@ The application supports both traditional account authentication and Google-base
 
 ### ☁️ Cloud & Infrastructure
 
-| Service           | Purpose                          |
-| ----------------- | -------------------------------- |
-| **Vercel**        | Frontend hosting and deployment  |
-| **Render**        | Backend API hosting              |
-| **MongoDB Atlas** | Managed MongoDB database         |
-| **Cloudinary**    | Image and media storage          |
-| **GitHub**        | Source control and collaboration |
-| **Postman**       | API development and testing      |
+| Service | Purpose |
+|---|---|
+| **Vercel** | Frontend hosting and deployment |
+| **Render** | Backend API hosting |
+| **MongoDB Atlas** | Managed cloud database |
+| **Cloudinary** | Image storage and media delivery |
 
----
+### 🔧 Development & Collaboration Tools
+
+| Tool | Purpose |
+|---|---|
+| **Git** | Version control |
+| **GitHub** | Source code hosting and collaboration |
+| **GitHub Actions** | Continuous integration and automated workflows |
+| **Postman** | API development and testing |
+
 
 ### 📱 Progressive Web App
 
@@ -643,31 +716,36 @@ The project also uses native web platform capabilities and SEO techniques includ
 * Runtime caching
 
 ---
-
 ### 🔧 Development Workflow
 
-```text id="h0rj7s"
-Git
- │
- ├── Feature Development
- │
- ├── Local Testing
- │      ├── Vitest
- │      ├── React Testing Library
- │      └── Supertest
- │
- ├── API Testing
- │      └── Postman
- │
- ├── Production Build
- │      └── Vite
- │
- └── Deployment
-        ├── Vercel → Frontend
-        └── Render → Backend
-```
+The development workflow combines version control, local quality checks, automated CI, production builds, and deployment.
 
----
+```text
+Git & GitHub
+     │
+     ▼
+Feature Development
+     │
+     ▼
+Local Quality Checks
+     ├── ESLint
+     ├── Vitest
+     ├── React Testing Library
+     ├── Supertest
+     └── Postman (API Testing)
+     │
+     ▼
+GitHub Actions CI
+     ├── Automated Linting
+     ├── Frontend Tests
+     ├── Backend Tests
+     └── Production Build
+     │
+     ▼
+Deployment
+     ├── Vercel → Frontend
+     └── Render → Backend
+```
 
 
 ---
@@ -986,38 +1064,47 @@ The PWA layer sits between the browser and selected network requests.
 The purpose is not to cache everything indiscriminately, but to apply an appropriate strategy based on the resource being requested.
 
 ---
-
 ## ☁️ Production Architecture
 
-The production environment separates application responsibilities across specialized services:
+Aman Blog uses a distributed deployment architecture in which the frontend, backend API, database, and external services operate as separate components.
 
 ```text
-                    Internet
-                       │
-                       ▼
-                ┌──────────────┐
-                │    Vercel    │
-                │   Frontend   │
-                └──────┬───────┘
-                       │
-                    HTTPS
-                       │
-                       ▼
-                ┌──────────────┐
-                │    Render    │
-                │  Express API │
-                └──────┬───────┘
-                       │
-              ┌────────┼─────────┐
-              │        │         │
-              ▼        ▼         ▼
-          MongoDB  Cloudinary  Gmail
-           Atlas      Media     Email
+                         Internet
+                            │
+                            ▼
+                     ┌──────────────┐
+                     │    Vercel    │
+                     │ React + Vite │
+                     │   Frontend   │
+                     └──────┬───────┘
+                            │
+                       HTTPS Requests
+                            │
+                            ▼
+                     ┌──────────────┐
+                     │    Render    │
+                     │ Express API  │
+                     └──────┬───────┘
+                            │
+                ┌───────────┼───────────┐
+                │           │           │
+                ▼           ▼           ▼
+          ┌──────────┐ ┌──────────┐ ┌──────────┐
+          │ MongoDB  │ │Cloudinary│ │  Gmail   │
+          │  Atlas   │ │   Media  │ │  Email   │
+          │ Database │ │ Storage  │ │ Service  │
+          └──────────┘ └──────────┘ └──────────┘
 ```
 
-This architecture keeps the frontend, API, database, and external media services independently deployable.
+### Architecture Responsibilities
 
----
+- **Vercel:** Hosts and serves the React frontend.
+- **Render:** Runs the Node.js and Express REST API.
+- **MongoDB Atlas:** Stores application data.
+- **Cloudinary:** Handles uploaded image storage and delivery.
+- **Gmail/Nodemailer:** Supports application email workflows.
+
+This separation makes each component easier to configure, manage, and deploy independently.
 
 ## 🧠 Architectural Principles
 
@@ -1038,25 +1125,43 @@ The architecture is intentionally modular so individual parts can evolve without
 
 ---
 ---
-
 ## 🧪 Testing & Quality Engineering
 
-Testing is a core part of Aman Blog's development workflow.
+Testing is an integral part of Aman Blog's development workflow. I use automated tests to validate frontend behavior, backend APIs, business logic, authentication, input validation, and important user workflows.
 
-Rather than relying only on manual browser testing, the project uses automated tests to verify **frontend behavior, backend APIs, business logic, validation, authentication, and important user flows**.
+### Testing Tools
 
-### 📊 Current Test Suite
+- **Vitest** — test runner and assertions.
+- **React Testing Library** — component and user-behavior testing.
+- **@testing-library/user-event** — realistic user interaction simulation.
+- **Supertest** — HTTP endpoint and API integration testing.
+- **jsdom** — browser-like environment for frontend tests.
 
-```text
-51 Test Files
-398 Assertions
-Frontend + Backend Testing
-Unit + Integration Testing
-```
+### 📊 Test Suite Results
 
-The goal is not simply to maximize a coverage percentage. The goal is to have tests that provide meaningful confidence when **adding features, fixing bugs, or refactoring existing code**.
+| Test Suite | Test Files | Passing Tests |
+|---|---:|---:|
+| Frontend | 37 | 255 |
+| Backend | 14 | 143 |
+| **Total** | **51** | **398** |
 
----
+### Testing Coverage Areas
+
+- Authentication and authorization flows.
+- Form submission and validation.
+- Component rendering and user interactions.
+- Navigation and protected routes.
+- Posts, comments, and content interactions.
+- Backend API endpoints and responses.
+- Services, controllers, and middleware.
+- Error handling and edge cases.
+
+### Quality Engineering Approach
+
+The goal is not simply to maximize a code coverage percentage. It's to write meaningful tests that provide confidence when adding features, fixing bugs, and refactoring existing code.
+
+I prioritize **observable behavior, important application workflows, and reliable frontend-backend interactions** over tests that depend heavily on implementation details.
+
 
 ## 🎨 Frontend Testing
 
@@ -1289,23 +1394,20 @@ npm test
 
 ---
 
-## 📈 Testing Roadmap
+### 📈 Testing & Quality Roadmap
 
-Future improvements include:
+- [x] Implement GitHub Actions CI with parallel frontend checks and Node.js compatibility testing.
+- [x] Automate frontend linting and testing.
+- [x] Automate backend testing across Node.js versions.
+- [x] Verify production builds through CI.
+- [ ] Add end-to-end testing with Playwright.
+- [ ] Expand accessibility testing.
+- [ ] Add visual regression testing.
+- [ ] Introduce a dedicated test database for backend integration tests.
+- [ ] Expand edge-case and failure-path coverage.
+- [ ] Add API load and performance testing.
+- [ ] Automate test coverage reporting.
 
-* [ ] End-to-end testing with Playwright
-* [ ] Accessibility testing
-* [ ] Visual regression testing
-* [ ] GitHub Actions CI testing
-* [ ] Dedicated test database for backend integration tests
-* [ ] Expanded edge-case coverage
-* [ ] API load and performance testing
-* [ ] Automated coverage reporting
-
-The objective is to gradually move testing closer to the **development and deployment pipeline**, reducing the chance of regressions reaching production.
-
----
----
 
 ## Performance Engineering & Optimization
 
@@ -2066,38 +2168,35 @@ As requirements changed, some earlier implementations became unsuitable.
 For example, the blog editor evolved from a basic textarea-based Markdown workflow toward a richer Markdown editing experience using Milkdown.
 
 The lesson was that maintaining software sometimes means replacing an existing approach rather than continuously adding workarounds around it.
+## What I Learned
 
-### What I Learned
+Building Aman Blog taught me lessons that go beyond learning a particular technology or framework.
 
-The biggest lessons from building Aman Blog were not limited to specific technologies.
+Throughout the project, I developed a better understanding of:
 
-I learned to think more carefully about:
+- **Architecture and maintainability:** thinking about structure before introducing additional complexity.
+- **Authentication and authorization:** understanding the difference between verifying identity and controlling access.
+- **API design:** defining clear boundaries between frontend and backend responsibilities.
+- **Automated testing:** using regression tests to verify existing behavior when introducing changes.
+- **Caching and data freshness:** balancing performance with the need for up-to-date information.
+- **External service integration:** handling dependencies on services outside the application's control.
+- **Production debugging:** investigating issues beyond the local development environment.
+- **Performance trade-offs:** considering how implementation decisions affect application responsiveness.
+- **Refactoring:** improving existing code as requirements and understanding evolve.
+- **Incremental development:** prioritizing maintainable solutions rather than focusing only on implementation speed.
 
-* Architecture before adding complexity
-* Authentication versus authorization
-* API boundaries
-* Automated regression testing
-* Data freshness and caching
-* External service reliability
-* Production debugging
-* Performance tradeoffs
-* Refactoring as a normal engineering activity
-* Designing features around maintainability rather than only initial implementation speed
+> **The goal is not simply to make a feature work. It is to understand why it works, verify that it continues to work, and make future changes easier and safer.**
+## 🚀 Future Improvements & Roadmap
 
-> **The goal is not simply to make a feature work. The goal is to understand why it works, verify that it keeps working, and make the next change easier.**
-
-## Future Improvements & Roadmap
-
-Aman Blog is an evolving project. Future work is focused on improving reliability, developer experience, testing depth, and scalability rather than simply adding more features.
+Aman Blog is an evolving project. Future improvements focus on strengthening reliability, testing, accessibility, developer experience, and scalability rather than adding features without a clear purpose.
 
 ### Testing & Quality
 
-* [ ] Add end-to-end testing with Playwright
-* [ ] Expand accessibility testing
-* [ ] Add GitHub Actions for automated CI
-* [ ] Improve test coverage for edge cases and failure paths
-* [ ] Introduce dedicated test database environments
-* [ ] Add API and application-level performance testing
+- [ ] Add end-to-end testing with Playwright.
+- [ ] Expand accessibility testing and automated checks.
+- [ ] Improve test coverage for edge cases and failure paths.
+- [ ] Introduce dedicated test database environments.
+- [ ] Expand API and integration testing.
 
 ### Frontend
 
@@ -2132,167 +2231,130 @@ Aman Blog is an evolving project. Future work is focused on improving reliabilit
 * [ ] Expand API abuse protection
 * [ ] Review authentication and authorization flows regularly
 * [ ] Improve security-focused automated tests
-
 ### Developer Experience
 
-* [ ] Add stronger API documentation
-* [ ] Improve local development setup
-* [ ] Standardize environment configuration
-* [ ] Improve CI/CD automation
-* [ ] Document architectural decisions and important tradeoffs
+- [ ] Expand API documentation with endpoint details, request/response examples, and error responses.
+- [ ] Simplify and document the local development setup.
+- [ ] Standardize environment variable configuration and validation.
+- [ ] Extend the existing GitHub Actions workflow with additional quality checks and automation.
+- [ ] Document important architectural decisions, design trade-offs, and implementation rationale.
 
 ### Long-Term Direction
 
-The longer-term goal is to continue evolving Aman Blog as a practical full-stack engineering project while applying lessons from larger applications.
+My long-term goal is to keep evolving Aman Blog as a practical full-stack engineering project while developing skills that apply to larger and more complex applications.
 
 Areas I plan to explore further include:
 
-```text
-TypeScript
-    ↓
-Advanced Backend Architecture
-    ↓
-System Design
-    ↓
-CI/CD & Observability
-    ↓
-AI-Powered Features
-    ↓
-Scalable Full-Stack Systems
-```
+- **TypeScript:** improving type safety and maintainability.
+- **Backend Architecture:** exploring more advanced architectural patterns and application structure.
+- **System Design:** understanding scalability, reliability, and trade-offs in larger systems.
+- **CI/CD & Observability:** extending automated workflows and learning better approaches to monitoring application behavior.
+- **AI-Powered Features:** exploring practical ways to integrate AI capabilities into full-stack applications.
+- **Scalable Systems:** applying these concepts to build more reliable and maintainable applications.
 
-> **A project does not have to be finished to demonstrate engineering. It should demonstrate how the engineer thinks about improving it.**
+> **A project does not have to be finished to demonstrate engineering. It should demonstrate how the engineer thinks, learns, and improves it.**
 
+## 📊 Project Metrics & Engineering Evidence
 
-## Project Metrics & Engineering Evidence
-
-Rather than measuring the project only by the number of features, I use measurable engineering signals to evaluate the application.
+I evaluate Aman Blog through practical engineering evidence, not simply the number of features it contains.
 
 ### Current Project Metrics
 
-| Area              | Evidence                                        |
-| ----------------- | ----------------------------------------------- |
-| Automated Testing | **51 test files**                               |
-| Test Assertions   | **398 assertions**                              |
-| Frontend Testing  | Vitest + React Testing Library                  |
-| Backend Testing   | Vitest + Supertest                              |
-| Authentication    | JWT + HTTP-only cookies + Google OAuth          |
-| Database          | MongoDB + Mongoose                              |
-| Media Storage     | Cloudinary                                      |
-| Email Automation  | Gmail + Nodemailer                              |
-| PWA               | Manifest + Service Worker + Runtime Caching     |
-| Deployment        | Vercel + Render                                 |
-| SEO               | Dynamic metadata + Open Graph + Structured Data |
-| API Architecture  | REST API + layered backend                      |
-| Admin System      | Protected administrative operations             |
+| Area | Evidence |
+|---|---|
+| Automated Testing | **51 test files** |
+| Passing Tests | **398 tests** |
+| Frontend Testing | Vitest, React Testing Library, and User Event |
+| Backend Testing | Vitest and Supertest |
+| Database | MongoDB and Mongoose |
+| Authentication | JWT-based authentication |
+| Media Storage | Cloudinary |
+| Email Integration | Nodemailer |
+| PWA | Web App Manifest, Service Worker, and runtime caching |
+| Deployment | Vercel and Render |
+| API Architecture | REST API with a layered backend |
+| Admin System | Protected administrative operations |
 
-### Testing Evidence
+### Test Suite Breakdown
 
-The test suite covers both frontend behavior and backend/API behavior.
+| Test Area | Test Files | Passing Tests |
+|---|---:|---:|
+| Frontend | 37 | 255 |
+| Backend | 14 | 143 |
+| **Total** | **51** | **398** |
 
-```text id="x4p7km"
-51 Test Files
-      │
-      ├── Frontend
-      │     ├── Components
-      │     ├── User Interactions
-      │     ├── Forms
-      │     ├── Authentication
-      │     └── Application Flows
-      │
-      └── Backend
-            ├── API Routes
-            ├── Authentication
-            ├── Validation
-            ├── Business Logic
-            └── Error Handling
+The test suite covers frontend components, user interactions, forms, authentication, API routes, validation, business logic, and error handling.
 
-              ↓
+### Production Deployment
 
-        398 Assertions
-```
+The frontend and backend are deployed independently:
 
-The purpose of these numbers is not to claim that a larger test suite automatically means better software. They demonstrate that automated verification is a significant part of the project.
+- **Frontend:** Vercel
+- **Backend:** Render
+- **Database:** MongoDB Atlas
+- **Media:** Cloudinary
+- **Email:** Gmail through Nodemailer
 
-### Deployment Evidence
+This separation allows the frontend and API to be deployed independently while communicating through HTTP endpoints.
 
-The production system separates the frontend from the backend:
+### Engineering Experience
 
-```text id="j6v3qd"
-                   GitHub
-                     │
-          ┌──────────┴──────────┐
-          ▼                     ▼
-       Vercel                 Render
-      Frontend               Backend
-                                  │
-                    ┌─────────────┼─────────────┐
-                    ▼             ▼             ▼
-               MongoDB Atlas  Cloudinary      Gmail
-```
+Aman Blog demonstrates practical experience with:
 
-This separation allows the frontend and API to be deployed independently while communicating through defined HTTP endpoints.
+- Full-stack application development
+- REST API design and integration
+- Authentication and authorization
+- Database-backed application development
+- Automated testing and regression prevention
+- Third-party service integration
+- Progressive Web App capabilities and runtime caching
+- SEO implementation
+- Production deployment and debugging
+- Performance measurement and improvement
 
-### Engineering Evidence Beyond Feature Count
+> **The important metric is not how many technologies appear in the stack. It is how effectively the application solves real engineering problems.**
 
-The project demonstrates practical experience with:
+## 🚀 Getting Started
 
-* Building and consuming REST APIs
-* Authentication and authorization
-* OAuth integration
-* Database-backed applications
-* Automated testing
-* Media management
-* Email automation
-* Progressive Web App architecture
-* Runtime caching
-* SEO implementation
-* Production deployment
-* Performance optimization
-* Debugging distributed application flows
-
-> **The important metric is not how many technologies appear in the stack. It is how many engineering problems the application actually solves.**
-
-
-## Getting Started
-
-Follow these steps to run Aman Blog locally.
+Follow these instructions to run Aman Blog locally.
 
 ### Prerequisites
 
-Make sure the following are installed:
+Make sure you have the following installed or configured:
 
-* Node.js
-* npm
-* Git
-* MongoDB or a MongoDB Atlas database
-* A Cloudinary account for image uploads
-* Google OAuth credentials if Google authentication is enabled locally
-* Gmail credentials/configuration if email workflows are being tested
+- **Node.js** – JavaScript runtime.
+- **npm** – Package manager.
+- **Git** – Version control.
+- **MongoDB** – Local MongoDB instance or MongoDB Atlas database.
+- **Cloudinary account** – Required for image upload functionality.
+- **Google OAuth credentials** – Required only if Google authentication is enabled.
+- **Gmail configuration** – Required for testing email-related functionality.
 
-### Clone the Repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/amanuel1221/aman-blog.git
 cd aman-blog
 ```
 
-The project contains separate frontend and backend applications, so install and configure each side independently.
+The repository contains separate frontend and backend applications. Each application has its own dependencies and environment configuration.
 
-### Frontend Setup
+### 2. Frontend Setup
+
+Open a terminal from the repository root:
 
 ```bash
 cd frontend
-npm install
+npm ci
 ```
 
-Create the frontend environment file:
+Create a `.env` file inside the `frontend` directory:
 
 ```env
 VITE_API_URL=http://localhost:5000/api
 ```
 
-Start the development server:
+Start the frontend development server:
 
 ```bash
 npm run dev
@@ -2304,24 +2366,23 @@ The frontend will normally be available at:
 http://localhost:5173
 ```
 
-### Backend Setup
+### 3. Backend Setup
 
-Open another terminal:
+Open a second terminal from the repository root:
 
 ```bash
 cd backend
-npm install
+npm ci
 ```
 
-Create a `.env` file containing the required backend configuration.
+Create a `.env` file inside the `backend` directory.
 
-Example structure:
+Example environment configuration:
 
 ```env
 PORT=5000
 
 MONGO_URI=your_mongodb_connection_string
-
 JWT_SECRET=your_jwt_secret
 
 CLIENT_URL=http://localhost:5173
@@ -2337,7 +2398,7 @@ EMAIL_USER=your_email
 EMAIL_PASSWORD=your_email_password
 ```
 
-> Never commit real credentials, API keys, database connection strings, or secrets to Git.
+Configure the credentials required by the features you intend to run. Optional integrations may require additional provider-specific configuration.
 
 Start the backend:
 
@@ -2351,16 +2412,18 @@ The API will normally run at:
 http://localhost:5000
 ```
 
-### Run Tests
+**Security note:** Never commit real credentials, API keys, database connection strings, or secrets to Git. Keep environment files out of version control.
 
-Frontend tests:
+### 4. Run Tests
+
+Run frontend tests from the repository root:
 
 ```bash
 cd frontend
 npm test
 ```
 
-Run tests once:
+Run the frontend test suite once:
 
 ```bash
 npm run test:run
@@ -2372,16 +2435,16 @@ Open the Vitest UI:
 npm run test:ui
 ```
 
-Backend tests:
+Run backend tests from the repository root:
 
 ```bash
 cd backend
 npm test
 ```
 
-### Production Build
+### 5. Build the Frontend
 
-Build the frontend:
+Create a production build:
 
 ```bash
 cd frontend
@@ -2394,7 +2457,9 @@ Preview the production build locally:
 npm run preview
 ```
 
-### Local Development Architecture
+### 6. Local Development Architecture
+
+During local development, the React frontend communicates with the Express backend through HTTP API requests.
 
 ```text
 ┌─────────────────────────────┐
@@ -2414,53 +2479,35 @@ npm run preview
    MongoDB  Cloudinary  Gmail
 ```
 
-### Development Workflow
-
-For local development, I generally run the frontend and backend independently:
-
-```text
-Terminal 1
-──────────
-cd frontend
-npm run dev
-
-Terminal 2
-──────────
-cd backend
-npm run dev
-```
-
-Then changes can be developed, tested, and verified locally before being pushed to the production deployment.
+Run the frontend and backend in separate terminals. Once both servers are running, you can develop, test, and verify changes locally before pushing them to the repository.
 
 ### Environment Configuration
 
-Different environments use different configuration values.
+Aman Blog uses environment variables to separate configuration from application source code across development and production environments.
 
 ```text
 Development
-     ↓
-localhost frontend
-     +
-localhost API
+     │
+     ├── React / Vite → localhost:5173
+     └── Express API  → localhost:5000
 
 Production
-     ↓
-Vercel frontend
-     +
-Render API
+     │
+     ├── React / Vite → Vercel
+     └── Express API  → Render
 ```
 
-This keeps deployment-specific configuration outside the application source code and allows the same codebase to operate across different environments.
+The frontend API endpoint and backend service credentials are configured independently for each environment.
 
-## Deployment & Production Architecture
+This allows the same application codebase to run in different environments without hard-coding deployment-specific values.
 
-Aman Blog uses a separated frontend and backend deployment model.
+## 🚀 Deployment & Production Architecture
 
-The frontend and API are deployed independently, while managed services provide database storage, media hosting, and email functionality.
+Aman Blog uses a separated frontend and backend deployment model. The application components are deployed independently, while managed services handle database storage, media hosting, and email delivery.
 
 ### Production Architecture
 
-```text id="z8m4qp"
+```text
                          GitHub
                            │
               ┌────────────┴────────────┐
@@ -2480,47 +2527,44 @@ The frontend and API are deployed independently, while managed services provide 
                └──────────┘      └───────────┘      └──────────┘
 ```
 
-### Frontend Deployment
+### Frontend Deployment — Vercel
 
-The React/Vite frontend is deployed through Vercel.
+The React/Vite frontend is deployed on Vercel.
 
-The frontend is responsible for:
+Its responsibilities include:
 
-* Rendering the React application
-* Client-side routing
-* Communicating with the backend API
-* PWA functionality
-* SEO metadata
-* Static asset delivery
-* Production builds
+- Rendering the React application.
+- Client-side routing.
+- Communicating with the backend REST API.
+- Progressive Web App functionality.
+- SEO metadata and static asset delivery.
+- Production builds.
 
-The API URL is configured through an environment variable rather than being hard-coded into application logic.
+The backend API endpoint is configured through an environment variable:
 
 ```env
 VITE_API_URL=https://your-production-api/api
 ```
 
-### Backend Deployment
+### Backend Deployment — Render
 
-The Node.js/Express API is deployed separately.
+The Node.js/Express backend is deployed separately on Render.
 
-The backend handles:
+Its responsibilities include:
 
-* Authentication
-* Authorization
-* API requests
-* Database operations
-* Validation
-* Business logic
-* File uploads
-* Email workflows
-* Administrative operations
+- Authentication and authorization.
+- REST API endpoints.
+- Request validation and business logic.
+- Database operations.
+- File upload handling.
+- Email workflows.
+- Protected administrative operations.
 
-The production backend communicates with the managed services required by the application.
+The backend connects to the external services required by the application through environment-based configuration.
 
-### Database
+### Database — MongoDB Atlas
 
-MongoDB Atlas provides the production database layer.
+MongoDB Atlas provides managed database hosting.
 
 ```text
 Express API
@@ -2532,33 +2576,33 @@ Mongoose
 MongoDB Atlas
 ```
 
-Application credentials and connection strings are stored as environment variables rather than committed to the repository.
+Mongoose handles application-level data modeling and database interactions. Connection strings and credentials are stored in environment variables.
 
-### Media Storage
+### Media Storage — Cloudinary
 
-Blog images and uploaded media are handled through Cloudinary.
+Cloudinary handles uploaded blog images and other media.
 
 ```text
 React
   ↓
 Express API
   ↓
-Multer
+Multer / Upload Handling
   ↓
 Validation
   ↓
 Cloudinary
   ↓
-Media URL
+Hosted Media URL
   ↓
 MongoDB
 ```
 
-This keeps large media files outside the application's primary database while allowing posts to reference their hosted media.
+Media files are stored outside the primary database, while their corresponding URLs and related metadata can be stored with application records.
 
-### Email Infrastructure
+### Email Infrastructure — Gmail & Nodemailer
 
-Email-related workflows are handled by Gmail/Nodemailer through the backend.
+Email workflows are handled by Nodemailer through the backend, using Gmail as the email service provider.
 
 ```text
 Application Event
@@ -2569,28 +2613,10 @@ Nodemailer
        ↓
 Gmail
        ↓
-User Email
+Recipient
 ```
 
-Examples include registration-related email workflows and application communication.
-
-### Environment Separation
-
-Development and production use different environment configurations.
-
-```text
-Development
-├── localhost frontend
-├── localhost API
-└── development services
-
-Production
-├── Vercel frontend
-├── Render API
-└── managed production services
-```
-
-Sensitive configuration such as database credentials, authentication secrets, OAuth credentials, Cloudinary credentials, and email credentials is kept outside the source code.
+This supports application-related email communication, including registration-related workflows.
 
 ### Production Considerations
 
