@@ -21,7 +21,7 @@ concurrency:
 
 jobs:
 
-  # 1. Frontend lint - runs in parallel across Node versions
+  # 1. Frontend lint - parallel Node.js matrix
   frontend-lint:
     name: Frontend ESLint (Node ${{ matrix.node-version }})
     runs-on: ubuntu-latest
@@ -54,7 +54,7 @@ jobs:
         run: npm run lint
 
 
-  # 2. Frontend tests - runs in parallel across Node versions
+  # 2. Frontend tests - parallel Node.js matrix
   frontend-tests:
     name: Frontend Tests (Node ${{ matrix.node-version }})
     runs-on: ubuntu-latest
@@ -88,9 +88,11 @@ jobs:
 
       - name: Run frontend tests
         run: npm run test:run
+        env:
+          NODE_OPTIONS: ${{ matrix.node-version == '26.x' && '--no-experimental-webstorage' || '' }}
 
 
-  # 3. Production build - waits for lint AND tests
+  # 3. Build - waits for all frontend lint and test matrix jobs
   frontend-build:
     name: Frontend Production Build
     runs-on: ubuntu-latest
@@ -132,7 +134,7 @@ jobs:
         run: npm run build
 
 
-  # 4. Backend tests - independent Node compatibility matrix
+  # 4. Backend tests - independent Node.js matrix
   backend-tests:
     name: Backend Tests (Node ${{ matrix.node-version }})
     runs-on: ubuntu-latest
