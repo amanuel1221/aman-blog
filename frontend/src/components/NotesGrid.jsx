@@ -1,11 +1,9 @@
 
-import React, {useMemo} from 'react';
 import notesData from '../store/notesData';
 
 
 
 const NotesGrid = () => {
-    const notes = useMemo(() => notesData, []);
     return (
         <section className="p-6 max-w-7xl mx-auto" data-testid="notes-grid" aria-labelledby="notes-grid-title">
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"

@@ -1,10 +1,10 @@
-import React, { useState, useMemo, useEffect } from "react";
+import { useState, useMemo, useEffect } from "react";
 import { getPosts } from "../api/postApi";
 import PostCard from "../components/PostCard";
 import SearchModal from "../components/SearchModal";
 import SEO from "../components/SEO";
 
-    
+
 const BlogsPage = () => {
   const [isSearchModalOpen, setIsSearchModalOpen] = useState(false);
   const [activeCategory, setActiveCategory] = useState("All");
@@ -12,7 +12,6 @@ const BlogsPage = () => {
 
 
   const [posts, setPosts] = useState([]);
-  const [loading, setLoading] = useState(true);
 
   useEffect(() => {
     const fetchPosts = async () => {
@@ -23,8 +22,6 @@ const BlogsPage = () => {
       } catch (err) {
         console.error(err);
         setPosts([]);
-      } finally {
-        setLoading(false);
       }
     };
 
@@ -78,7 +75,7 @@ const BlogsPage = () => {
   return (
 
     <>
-      <SEO 
+      <SEO
         title="Software Engineering Blog | React, JavaScript, Vitest & Web Development"
         description="Explore practical software engineering tutorials covering React, JavaScript, TypeScript, Node.js, Vitest, REST APIs, performance optimization, testing, and scalable full-stack web development."
         canonicalUrl={blogAbsoluteUrl}

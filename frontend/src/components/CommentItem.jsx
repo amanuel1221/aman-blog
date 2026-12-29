@@ -1,4 +1,4 @@
-import React, { useState, useMemo, useCallback } from "react";
+import { useState, useMemo, useCallback } from "react";
 import { FaReply, FaThumbsUp, FaThumbsDown, FaRegThumbsUp, FaRegThumbsDown } from "react-icons/fa";
 
 const ReactionButtons = ({ item, currentUserId, onLike, onDislike, testIdPrefix }) => {
@@ -48,7 +48,7 @@ export default function CommentItem({
   onLike,
   onDislike,
   currentUserId,
-  currentUserName,
+
 }) {
   const [showReply, setShowReply] = useState(false);
   const [replyText, setReplyText] = useState("");
@@ -61,7 +61,6 @@ export default function CommentItem({
       : "Recently";
   }, [comment]);
 
-  if (!comment) return null;
 
   const submitReply = useCallback(
     async (e) => {
@@ -97,6 +96,8 @@ export default function CommentItem({
 
   const authorName = useMemo(() => comment?.author?.name || "Anonymous", [comment]);
   const isOwnComment = currentUserId && comment.author?._id === currentUserId;
+  if (!comment) return null;
+
 
   return (
     <article className="bg-white border border-gray-200 rounded-2xl p-5 mb-4 shadow-sm" data-testid="comment-item" aria-label="User comment">
@@ -199,7 +200,7 @@ export default function CommentItem({
                 </button>
               </div>
             )}
-          </div> 
+          </div>
 
           {showReply && (
             <section className="mt-3 bg-gray-50 border border-gray-100 rounded-xl p-3.5">
@@ -293,7 +294,7 @@ export default function CommentItem({
                             {reply.content || ""}
                           </p>
                         )}
-                        
+
                         <div className="mt-2.5 flex items-center justify-between gap-4">
                           <div className="scale-90 origin-left">
                             <ReactionButtons

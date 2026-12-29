@@ -1,9 +1,9 @@
-import React, { useState } from "react";
-import { useAuth } from "../context/AuthContext";
+import { useState } from "react";
+import { useAuth } from "../context/useAuth";
 import { useNavigate } from "react-router-dom";
 import { toast } from "react-toastify";
 const AuthForm = ({ initialMode = "login" }) => {
-  const { login, signup, error } = useAuth();
+  const { login, signup } = useAuth();
   const navigate = useNavigate();
 
   const [mode, setMode] = useState(initialMode);
@@ -98,7 +98,7 @@ const AuthForm = ({ initialMode = "login" }) => {
     setSubmitting(false);
 
     if (!result.success) {
-      toast.error(error || "invalid credentials");
+      toast.error(result.message || "Invalid credentials");
       return;
     }
 
@@ -323,11 +323,6 @@ return (
           </p>
         )}
       </div>
-      {error && (
-        <div className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-600">
-          {error}
-        </div>
-      )}
 
       <button
         type="submit"

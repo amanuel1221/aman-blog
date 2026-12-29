@@ -1,4 +1,3 @@
-import React from "react";
 import { render, screen } from "@testing-library/react";
 import { describe, it, expect, vi, beforeEach } from "vitest";
 import userEvent from "@testing-library/user-event";
@@ -26,7 +25,6 @@ describe("CommentItem Component", () => {
     onLike: vi.fn(),
     onDislike: vi.fn(),
     currentUserId: "u1",
-    currentUserName: "Amanuel",
   };
 
   beforeEach(() => {

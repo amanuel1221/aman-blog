@@ -1,5 +1,4 @@
-import React from "react";
-import { render, screen, waitFor, within } from "@testing-library/react";
+import { render, screen, waitFor } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import { describe, it, expect, vi, beforeEach } from "vitest";
 import AdminDashboard from "../../admin/pages/AdminDashboard";
@@ -26,39 +25,7 @@ vi.mock("../components/TopPostsTable", () => ({ default: () => <div data-testid=
 vi.mock("../components/MessagesTable", () => ({ default: () => <div data-testid="messages-table" /> }));
 
 describe("AdminDashboard Page", () => {
-  const mockData = {
-    data: {
-      stats: {
-        totalPosts: 10,
-        totalUsers: 5,
-        totalLikes: 20,
-        totalComments: 7,
-        totalViews: 400,
-        totalMessages: 3,
-      },
-      topPosts: [
-        {
-          _id: "1", // Changed from id to _id to resolve the React key warning
-          title: "Sample Admin Post",
-          views: 100,
-          likes: [],
-          commentsCount: 4,
-          createdAt: "2026-07-01T00:00:00.000Z",
-        },
-      ],
-      engagementBreakdown: [{ id: 1, value: 50 }],
-      monthlyActivity: [{ month: "Jan", views: 10 }],
-      recentMessages: [
-        {
-          _id: "1", // Changed from id to _id
-          name: "Jane Doe",
-          email: "jane@example.com",
-          message: "Hello admin.",
-          createdAt: "2026-07-01T00:00:00.000Z",
-        },
-      ],
-    },
-  };
+
 
   beforeEach(() => {
     vi.clearAllMocks();

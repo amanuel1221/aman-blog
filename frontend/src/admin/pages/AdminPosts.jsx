@@ -1,5 +1,4 @@
-import { useMemo, useState, useEffect, useCallback } from "react";
-import { useNavigate } from "react-router-dom";
+import { useMemo, useState, useEffect } from "react";import { useNavigate } from "react-router-dom";
 import StatCard from "../components/StatCard";
 import TopPostsTable from "../components/TopPostsTable";
 import { getPosts, deletePost } from "../../api/postApi";
@@ -11,21 +10,38 @@ const AdminPosts = () => {
   const [deletingId, setDeletingId] = useState(null);
   const navigate = useNavigate();
 
-  const fetchPosts = useCallback(async () => {
+  useEffect(() => {
+  let isActive = true;
+
+  const loadPosts = async () => {
     try {
       const res = await getPosts(1, 1000);
-      setPosts(res.data.posts || []);
+
+      if (isActive) {
+        setPosts(res.data.posts || []);
+      }
     } catch (err) {
       console.error("Failed to load posts:", err);
-      setError(err?.response?.data?.message || "We encountered an issue updating your article directory.");
-    } finally {
-      setLoading(false);
-    }
-  }, []);
 
-  useEffect(() => {
-    fetchPosts();
-  }, [fetchPosts]);
+      if (isActive) {
+        setError(
+          err?.response?.data?.message ||
+            "We encountered an issue updating your article directory."
+        );
+      }
+    } finally {
+      if (isActive) {
+        setLoading(false);
+      }
+    }
+  };
+
+  loadPosts();
+
+  return () => {
+    isActive = false;
+  };
+}, []);
 
   const stats = useMemo(() => {
     const safePosts = posts || [];

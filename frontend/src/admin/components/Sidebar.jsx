@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useNavigate, NavLink } from "react-router-dom";
-import { useAuth } from "../../context/AuthContext";
+import { useAuth } from "../../context/useAuth";
 import { FiHome, FiFileText, FiMail, FiBarChart2, FiLogOut, FiMenu, FiX } from "react-icons/fi";
 
 const menuItems = [

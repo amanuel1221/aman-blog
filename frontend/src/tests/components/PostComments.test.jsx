@@ -1,10 +1,9 @@
-import React from "react";
 import { render, screen, waitFor } from "@testing-library/react";
 import { describe, it, expect, vi, beforeEach } from "vitest";
 import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router-dom";
 import PostComments from "../../components/PostComments";
-import { useAuth } from "../../context/AuthContext";
+import { useAuth } from "../../context/useAuth";
 import * as commentApi from "../../api/commentApi";
 
 const mockUser = {
@@ -15,7 +14,7 @@ const mockUser = {
 const mockNavigate = vi.fn();
 
 // Mock all internal structural dependencies 
-vi.mock("../../context/AuthContext", () => ({
+vi.mock("../../context/useAuth", () => ({
   useAuth: vi.fn(),
 }));
 

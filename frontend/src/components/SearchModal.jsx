@@ -1,64 +1,83 @@
-import { useState, useEffect, useMemo, useRef } from "react";
+import { useState, useEffect, useRef } from "react";
 import { NavLink } from "react-router-dom";
 import { FaTimes, FaUserCircle } from "react-icons/fa";
 import { getPosts } from "../api/postApi";
 import CategoryFilter from "./categoryFilter";
 
+// Only mount the search modal when it is open.
+// This automatically resets its state each time it opens.
 const SearchModal = ({ open, onClose }) => {
+  if (!open) return null;
+
+  return <SearchModalContent onClose={onClose} />;
+};
+
+const SearchModalContent = ({ onClose }) => {
   const [searchTerm, setSearchTerm] = useState("");
   const [debouncedTerm, setDebouncedTerm] = useState("");
   const [selectedCategory, setSelectedCategory] = useState("All");
   const [categories, setCategories] = useState([]);
   const [results, setResults] = useState([]);
-  const [loading, setLoading] = useState(false);
 
   const requestIdRef = useRef(0);
 
-  // Reset on open/close
+  // Lock body scrolling while the modal is open.
   useEffect(() => {
-    if (open) {
-      setSearchTerm("");
-      setDebouncedTerm("");
-      setSelectedCategory("All");
-      document.body.style.overflow = "hidden";
-    } else {
-      document.body.style.overflow = "unset";
-    }
+    const previousOverflow = document.body.style.overflow;
+
+    document.body.style.overflow = "hidden";
 
     return () => {
-      document.body.style.overflow = "unset";
+      document.body.style.overflow = previousOverflow || "unset";
     };
-  }, [open]);
+  }, []);
 
-  // Debounce raw input -> debouncedTerm
+  // Debounce search input.
   useEffect(() => {
-    const handle = setTimeout(() => setDebouncedTerm(searchTerm.trim()), 300);
+    const handle = setTimeout(() => {
+      setDebouncedTerm(searchTerm.trim());
+    }, 300);
+
     return () => clearTimeout(handle);
   }, [searchTerm]);
 
+  // Fetch available categories.
   useEffect(() => {
-    if (!open) return;
+    let isActive = true;
 
     const fetchCategories = async () => {
       try {
         const res = await getPosts(1, 1000);
-        const values = new Set((res.data.posts || []).map((p) => p.category).filter(Boolean));
-        setCategories(["All", ...Array.from(values)]);
+
+        const values = new Set(
+          (res.data.posts || [])
+            .map((post) => post.category)
+            .filter(Boolean)
+        );
+
+        if (isActive) {
+          setCategories(["All", ...Array.from(values)]);
+        }
       } catch (err) {
         console.error("Failed to load categories:", err);
-        setCategories(["All"]);
+
+        if (isActive) {
+          setCategories(["All"]);
+        }
       }
     };
 
     fetchCategories();
-  }, [open]);
 
-  // Fetch results whenever the debounced term or category changes
+    return () => {
+      isActive = false;
+    };
+  }, []);
+
+  // Fetch results whenever the search term or category changes.
   useEffect(() => {
-    if (!open) return;
-
     const currentRequestId = ++requestIdRef.current;
-    setLoading(true);
+    let isActive = true;
 
     const fetchResults = async () => {
       try {
@@ -68,21 +87,36 @@ const SearchModal = ({ open, onClose }) => {
           debouncedTerm,
           selectedCategory !== "All" ? selectedCategory : ""
         );
-        if (currentRequestId !== requestIdRef.current) return;
+
+        if (
+          !isActive ||
+          currentRequestId !== requestIdRef.current
+        ) {
+          return;
+        }
 
         setResults(res.data.posts || []);
       } catch (err) {
-        if (currentRequestId !== requestIdRef.current) return;
+        if (
+          !isActive ||
+          currentRequestId !== requestIdRef.current
+        ) {
+          return;
+        }
+
         console.error("Search failed:", err);
         setResults([]);
-      } finally {
-        if (currentRequestId === requestIdRef.current) setLoading(false);
       }
     };
 
     fetchResults();
-  }, [open, debouncedTerm, selectedCategory]);
 
+    return () => {
+      isActive = false;
+    };
+  }, [debouncedTerm, selectedCategory]);
+
+  // Close modal with Escape.
   useEffect(() => {
     const handleEsc = (e) => {
       if (e.key === "Escape") {
@@ -96,11 +130,6 @@ const SearchModal = ({ open, onClose }) => {
       window.removeEventListener("keydown", handleEsc);
     };
   }, [onClose]);
-
-  if (!open) return null;
-
-
-
 
   return (
     <div
@@ -116,7 +145,6 @@ const SearchModal = ({ open, onClose }) => {
         onClick={(e) => e.stopPropagation()}
         data-testid="search-modal-content"
       >
-
         <div className="sticky top-0 bg-white/95 backdrop-blur-md border-b border-gray-100 p-6 z-10">
           <div className="flex items-center justify-between mb-4">
             <h2
@@ -137,11 +165,9 @@ const SearchModal = ({ open, onClose }) => {
             </button>
           </div>
 
-
           <div className="grid md:grid-cols-3 gap-4">
             <div className="md:col-span-2">
               <input
-                type="search"
                 type="search"
                 name="search"
                 autoComplete="off"
@@ -161,15 +187,19 @@ const SearchModal = ({ open, onClose }) => {
             />
           </div>
 
-          <p className="mt-3 text-sm text-gray-500 font-medium" aria-live="polite">
+          <p
+            className="mt-3 text-sm text-gray-500 font-medium"
+            aria-live="polite"
+          >
             {results.length}{" "}
             {results.length === 1 ? "result" : "results"} found
           </p>
         </div>
 
-
-
-        <div className="p-6 bg-gray-50/30 min-h-[350px]" data-testid="search-modal-results">
+        <div
+          className="p-6 bg-gray-50/30 min-h-[350px]"
+          data-testid="search-modal-results"
+        >
           {results.length > 0 ? (
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {results.map((post) => (
@@ -181,7 +211,6 @@ const SearchModal = ({ open, onClose }) => {
                     <img
                       src={post.coverImage}
                       alt={`${post.title} - ${post.category} article`}
-
                       className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
                       loading="lazy"
                       decoding="async"
@@ -195,10 +224,15 @@ const SearchModal = ({ open, onClose }) => {
                   <div className="flex flex-col flex-grow p-5">
                     <div className="flex items-center gap-2 mb-3 text-sm text-gray-500">
                       <FaUserCircle className="text-gray-400" />
+
                       <span>{post.author?.name || post.author}</span>
+
                       <span>•</span>
+
                       <time dateTime={post.date}>{post.date}</time>
+
                       <span>•</span>
+
                       <span>{post.readTime}</span>
                     </div>
 
@@ -230,11 +264,17 @@ const SearchModal = ({ open, onClose }) => {
             </div>
           ) : (
             <div className="text-center py-20">
-              <h3 className="text-xl font-semibold text-gray-700" data-testid="search-modal-no-results">
+              <h3
+                className="text-xl font-semibold text-gray-700"
+                data-testid="search-modal-no-results"
+              >
                 No articles found
               </h3>
 
-              <p className="text-gray-500 mt-2" data-testid="search-modal-no-results-description">
+              <p
+                className="text-gray-500 mt-2"
+                data-testid="search-modal-no-results-description"
+              >
                 Try a different keyword or category.
               </p>
             </div>
@@ -243,5 +283,6 @@ const SearchModal = ({ open, onClose }) => {
       </div>
     </div>
   );
-}
+};
+
 export default SearchModal;

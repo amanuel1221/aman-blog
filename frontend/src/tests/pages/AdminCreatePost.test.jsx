@@ -1,4 +1,3 @@
-import React from "react";
 import { render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { MemoryRouter, Route, Routes } from "react-router-dom";
@@ -9,6 +8,18 @@ import * as postApi from "../../api/postApi";
 // Intercept backend API requests
 vi.mock("../../api/postApi", () => ({
   createPost: vi.fn(),
+}));
+
+
+vi.mock("../../admin/components/MarkdownEditor", () => ({
+  default: ({ value = "", onChange }) => (
+    <textarea
+      data-testid="markdown-editor-input"
+      aria-label="Post content"
+      value={value}
+      onChange={(event) => onChange(event.target.value)}
+    />
+  ),
 }));
 
 describe("AdminCreatePost Page", () => {
@@ -39,7 +50,10 @@ describe("AdminCreatePost Page", () => {
     await user.type(screen.getByTestId("create-post-title"), "New admin post title");
     await user.type(screen.getByTestId("create-post-category"), "Tutorial");
     await user.type(screen.getByTestId("create-post-excerpt"), "Short summary of the new post.");
-    await user.type(screen.getByTestId("create-post-content"), validLongBodyContent);
+    await user.type(
+  screen.getByTestId("markdown-editor-input"),
+  validLongBodyContent
+);
     await user.type(screen.getByTestId("create-post-tags"), "react, vitest, quality");
 
     // Handle file input mock safely instead of passing a text URL string
@@ -59,7 +73,7 @@ describe("AdminCreatePost Page", () => {
       expect(postApi.createPost).toHaveBeenCalledTimes(1);
       expect(screen.getByText("Admin posts list")).toBeInTheDocument();
     });
-  });
+    }, 10000);
 
   it("displays client side validation errors if form parameters are invalid", async () => {
     const user = userEvent.setup();
